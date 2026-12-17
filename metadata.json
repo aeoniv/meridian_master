@@ -1,0 +1,6 @@
+{
+  "name": "Clarion",
+  "description": "Interactive knowledge illustrator that turns concepts, notes, and documents into animated visual diagrams, guided stages, analogies, and active recall checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
